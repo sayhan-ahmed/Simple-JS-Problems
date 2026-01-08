@@ -92,6 +92,7 @@ Write A Function That Prints Numbers From 1 To 20.
 - For multiples of 5, print "Pong"
 - For multiples of both 3 and 5, print "PingPong"
 - If the number is not a multiple of 3 or 5, print the number itself
+
 **Example Output:**
 
 - 1, 2, Ping, 4, Pong, Ping, 7, 8, Ping, Pong, 11, Ping, 13, 14, PingPong, 16 …..
